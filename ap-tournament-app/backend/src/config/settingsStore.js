@@ -10,7 +10,7 @@ const defaultSettings = {
   geminiApiKeys: ['', '', ''],
   geminiKeyIndex: 0,
   geminiModel: 'gemini-flash-latest',
-  geminiDailyUsage: 0, // Tracks total daily API usage for rate limiting
+  geminiDailyUsage: 0, // Tracks daily API usage
   geminiDailyDate: '',
   geminiLastLatencyMs: null,
   geminiLastStatus: 'unknown',
