@@ -10,7 +10,7 @@ router.use(authMiddleware);
 
 router.get('/', listMyTournaments);
 router.post('/', createTournament);
-router.post('/ocr-scan', recordOcrScan);
+router.post('/ocr-scan', recordOcrScan); // Endpoint to record OCR scan events
 router.get('/:id', tournamentOwnerMiddleware, getTournament);
 router.put('/:id', tournamentOwnerMiddleware, updateTournament);
 router.delete('/:id', tournamentOwnerMiddleware, deleteTournament);
