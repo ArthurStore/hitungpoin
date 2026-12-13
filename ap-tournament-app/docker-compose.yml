@@ -6,7 +6,7 @@ services:
     container_name: ap-backend
     restart: unless-stopped
     ports:
-      - "5001:5001"
+      - "5001:5001" # API server port
     environment:
       NODE_ENV: production
       PORT: 5001
