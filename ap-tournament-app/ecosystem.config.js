@@ -1,3 +1,4 @@
+// Ecosystem configuration for production deployment
 module.exports = {
   apps: [
     {
