@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/hitungpoin/', // subpath deployment for hitungpoin
+  base: '/hitungpoin/',
   server: {
     port: 5174,
     proxy: {
