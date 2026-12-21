@@ -12,7 +12,7 @@ const tournamentSchema = new mongoose.Schema(
     format: { type: String, enum: ['Fast Tour', 'One Day', 'Champions Rush', 'CR League'], default: 'One Day' },
     inputMode: { type: String, enum: ['cr_biasa', 'cr_league'], default: 'cr_biasa' },
     status: { type: String, enum: ['draft', 'active', 'completed'], default: 'active' },
-    targetPoints: { type: Number, default: 80 }, // default tournament points target
+    targetPoints: { type: Number, default: 80 },
     totalMatches: { type: Number, default: 6 },
     matchConfigs: [matchConfigSchema],
     ownerId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
